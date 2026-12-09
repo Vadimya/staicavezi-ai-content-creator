@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root { --ink:#18201d; --muted:#68736d; --paper:#f4f5ef; --card:#fff; --lime:#d8f36a; --line:#e6e9e1; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:'DM Sans',sans-serif; }
+.topbar { height:76px; padding:0 7vw; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); background:#fbfcf8; }
+.brand { display:flex; align-items:center; gap:11px; color:var(--ink); text-decoration:none; font-family:'Space Grotesk',sans-serif; font-size:20px; font-weight:700; }
+.brand-mark { display:grid; place-items:center; width:34px; height:34px; background:var(--lime); border-radius:11px; }
+.tag,.eyebrow,.result-label,footer { letter-spacing:.12em; font-size:10px; font-weight:700; }
+.tag { color:var(--muted); }
+.shell { max-width:1180px; margin:auto; padding:66px 28px 30px; }
+.hero { max-width:720px; margin-bottom:42px; }
+.eyebrow { color:#73804b; margin:0 0 13px; }
+h1,h2,h3,p { margin-top:0; }
+h1 { font:600 clamp(42px,6vw,68px)/1.03 'Space Grotesk',sans-serif; letter-spacing:-.055em; margin-bottom:18px; }
+h1 span { color:#82983b; }
+.intro { max-width:570px; color:var(--muted); font-size:16px; line-height:1.7; }
+.workspace { display:grid; grid-template-columns: .9fr 1.1fr; gap:20px; align-items:stretch; }
+.panel { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:27px; box-shadow:0 12px 35px rgba(32,45,33,.035); }
+.panel-heading { display:flex; justify-content:space-between; align-items:center; margin-bottom:28px; }
+.panel-heading .eyebrow { margin-bottom:7px; }
+h2 { font:600 23px 'Space Grotesk',sans-serif; margin:0; letter-spacing:-.03em; }
+.step { color:#a3b56b; letter-spacing:4px; font-size:12px; }
+label { display:block; font-size:12px; font-weight:700; margin:19px 0 8px; }
+input,select { width:100%; border:1px solid var(--line); border-radius:9px; background:#fbfcf9; padding:13px 12px; font:14px 'DM Sans',sans-serif; color:var(--ink); outline:none; }
+input:focus,select:focus { border-color:#9caf58; box-shadow:0 0 0 3px rgba(216,243,106,.25); }
+.two-col { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.primary-btn { width:100%; margin-top:25px; border:0; border-radius:10px; background:var(--ink); color:white; padding:15px 17px; font:700 13px 'DM Sans',sans-serif; cursor:pointer; display:flex; justify-content:space-between; }
+.primary-btn:hover { background:#344139; }
+.note { color:#929b94; font-size:10px; line-height:1.5; margin:12px 0 0; }
+.copy-btn { border:1px solid var(--line); background:#fff; border-radius:8px; padding:9px 12px; font:600 11px 'DM Sans',sans-serif; cursor:pointer; }
+.copy-btn:disabled { opacity:.4; cursor:not-allowed; }
+.empty-state { min-height:370px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:25px; color:var(--muted); }
+.spark { width:48px; height:48px; display:grid; place-items:center; border-radius:15px; background:#f1f6df; color:#82983b; font-size:27px; margin-bottom:17px; }
+.empty-state h3 { font:600 19px 'Space Grotesk',sans-serif; color:var(--ink); margin-bottom:8px; }
+.empty-state p { max-width:290px; font-size:12px; line-height:1.7; }
+.result article { padding:17px 0; border-top:1px solid var(--line); }
+.result-label { color:#82983b; margin-bottom:8px; }
+.result article p:not(.result-label),.result li { font-size:13px; line-height:1.7; color:#4e5a52; }
+.result ol { padding-left:19px; margin:0; }
+.hidden { display:none; }
+footer { display:flex; justify-content:space-between; gap:20px; color:#929b94; padding:28px 2px 0; font-size:9px; }
+@media(max-width:800px) { .workspace { grid-template-columns:1fr; } .shell { padding-top:45px; } }
+@media(max-width:480px) { .topbar { padding:0 20px; } .tag { font-size:8px; } .panel { padding:21px; } .two-col { grid-template-columns:1fr; gap:0; } footer { flex-direction:column; } }

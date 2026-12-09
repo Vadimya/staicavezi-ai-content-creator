@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A lightweight planning tool for short-form educational videos.">
+  <title>StaiCăVezi — AI Content Creator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">S</span><span>StaiCăVezi</span></a>
+    <span class="tag">CREATOR WORKSPACE</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">IDEAS INTO STORIES</p>
+      <h1>Make your next<br><span>“Știai că...?”</span> video.</h1>
+      <p class="intro">Plan short educational videos, shape a hook, and prepare visual prompts — all in one simple workspace.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="panel form-panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow">01 / VIDEO BRIEF</p><h2>Build your idea</h2></div>
+          <span class="step">● ● ●</span>
+        </div>
+
+        <label for="topic">Topic or subject</label>
+        <input id="topic" type="text" placeholder="e.g. Hidden places in Moldova">
+
+        <div class="two-col">
+          <div>
+            <label for="language">Language</label>
+            <select id="language">
+              <option value="Romanian">Romanian</option>
+              <option value="English">English</option>
+            </select>
+          </div>
+          <div>
+            <label for="tone">Tone</label>
+            <select id="tone">
+              <option value="Curious and humorous">Curious & humorous</option>
+              <option value="Mysterious">Mysterious</option>
+              <option value="Documentary">Documentary</option>
+              <option value="Energetic">Energetic</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="duration">Target video length</label>
+        <select id="duration">
+          <option value="30–45 seconds">30–45 seconds</option>
+          <option value="45–60 seconds">45–60 seconds</option>
+          <option value="60–90 seconds">60–90 seconds</option>
+        </select>
+
+        <button id="generate" class="primary-btn">Generate video plan <span>↗</span></button>
+        <p class="note">This demo creates a structured starter draft in your browser. No AI API is connected.</p>
+      </div>
+
+      <div class="panel output-panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow">02 / YOUR CREATIVE DRAFT</p><h2>Video plan</h2></div>
+          <button id="copy" class="copy-btn" disabled>Copy plan</button>
+        </div>
+        <div id="empty" class="empty-state">
+          <div class="spark">✳</div>
+          <h3>Your next idea starts here.</h3>
+          <p>Add a topic and generate a plan to see a hook, narration outline, and visual direction.</p>
+        </div>
+        <div id="result" class="result hidden">
+          <article><p class="result-label">THE HOOK</p><p id="hook"></p></article>
+          <article><p class="result-label">STORY STRUCTURE</p><ol id="outline"></ol></article>
+          <article><p class="result-label">VISUAL DIRECTION</p><p id="visual"></p></article>
+          <article><p class="result-label">CALL TO ACTION</p><p id="cta"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <footer><span>STAI CĂ VEZI · INDEPENDENT CREATOR PROJECT</span><span>Made to make learning interesting.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
